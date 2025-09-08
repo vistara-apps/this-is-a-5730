@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    color-scheme: dark;
+  }
+  
+  body {
+    @apply bg-bg text-white;
+  }
+}
+
+@layer components {
+  .dashboard-card {
+    @apply bg-surface p-6 rounded-lg shadow-card;
+  }
+  
+  .payment-item {
+    @apply bg-surface p-4 rounded-md border-l-4 transition-all duration-200;
+  }
+  
+  .payment-item.upcoming {
+    @apply border-l-yellow-500;
+  }
+  
+  .payment-item.paid {
+    @apply border-l-accent;
+  }
+  
+  .payment-item.overdue {
+    @apply border-l-red-500;
+  }
+  
+  .btn-primary {
+    @apply bg-accent text-white px-4 py-2 rounded-md hover:opacity-90 transition-opacity duration-200;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface border border-gray-600 text-white px-4 py-2 rounded-md hover:bg-gray-700 transition-colors duration-200;
+  }
+}
